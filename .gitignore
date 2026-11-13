@@ -13,3 +13,4 @@ build/
 coverage/
 target/
 *.class
+out/
