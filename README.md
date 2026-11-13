@@ -1,38 +1,45 @@
-# Back-end-web.rw
+# Java 기초 및 백엔드 학습 기록
 
-백엔드 개발자로 성장하기 위해 학습한 웹 서버 개발 과정을 정리한 저장소입니다.  
-단순한 코드 기록을 넘어, 다른 개발자도 참고할 수 있는 구조와 설명을 갖춘 저장소로 발전시키는 것을 목표로 합니다.
+Java 문법과 콘솔 프로그램을 연습한 수업 저장소입니다.
+현재 파일 구조는 Java 기초 실습 중심이며, Spring Boot·MySQL·REST API 연동은 구현 완료 항목으로 표시하지 않습니다.
 
-## 📌 저장소 소개
+## 먼저 볼 코드
 
-이 저장소는 백엔드 웹 서버 개발을 학습하며 작성한 코드와 실습 내용을 정리하는 공간입니다.  
-REST API 설계, 서버 로직 구현, 데이터베이스 연동, 프론트엔드와 백엔드 연결 과정을 직접 구현하며 기록합니다.
+- [숫자 야구](Desktop/JAVA/src/main/java/week01/Baseballgame.java)
+- [휴일 확인](Desktop/JAVA/src/main/java/week01/HolidayCheck.java)
+- [윤년 확인](Desktop/JAVA/src/main/java/week01/LeapYearCheck01.java)
+- [입력과 조건문 실습](Desktop/JAVA/src/main/java/week02/Main.java)
 
-또한 향후 오픈소스 프로젝트에 기여할 수 있도록  
-코드 구조, 커밋 기록, 문서화 습관을 함께 연습하는 것을 목표로 합니다.
+## 구조와 진행 상태
 
-## 🛠 사용 기술
+- [Desktop/JAVA/src/main/java](Desktop/JAVA/src/main/java/): week01~week15 패키지
+- [Desktop/JAVA/lib](Desktop/JAVA/lib/): ICU4J JAR 포함
+- 주차 폴더의 존재만으로 해당 주차 학습이 완료된 것은 아닙니다. 안내 문구만 출력하는 파일과 실제 로직을 구분해 확인하세요.
+- 기존 경로는 수업 자료와의 연결을 위해 유지했습니다.
 
-- Java
-- Spring Boot
-- MySQL
-- HTML / CSS / JavaScript
-- Git / GitHub
+## 실행 예시
 
-## 📚 학습 및 구현 내용
+JDK 설치 후 저장소 루트에서 기본 예제를 컴파일합니다.
 
-- REST API 설계
-- HTTP 메서드 활용
-- Controller / Service / Repository 구조 이해
-- DTO 설계
-- 데이터베이스 연동
-- 프론트엔드와 백엔드 연결
-- GitHub를 활용한 코드 관리
+```bash
+mkdir -p out
+javac -encoding UTF-8 -d out Desktop/JAVA/src/main/java/week01/Main.java
+java -cp out week01.Main
+```
 
-## 🎯 목표
+다른 예제는 클래스 이름과 필요한 라이브러리를 확인해 실행합니다.
+이 문서 정리에서는 전체 Java 예제의 실행을 검증하지 않았습니다.
 
-이 저장소의 목표는 단순히 코드를 저장하는 것이 아니라,  
-내가 작성한 코드를 설명하고 개선하며, 다른 사람도 이해할 수 있는 형태로 정리하는 것입니다.
+## 알려진 확인 항목
 
-앞으로는 기능 단위로 코드를 정리하고, README 문서와 주석을 보완하여  
-오픈소스 기여와 실무 백엔드 개발에 도움이 되는 저장소로 발전시킬 예정입니다.
+- week02/Main.java의 BMI 계산식에 `* 0`이 포함돼 있습니다. 계산식과 단위 변환을 검토해야 합니다.
+- 외부 JAR 의존성은 향후 Maven 또는 Gradle로 관리하는 방향을 검토합니다.
+
+## 다음 학습
+
+- [ ] 기존 콘솔 예제의 입력값 검증과 계산 결과 확인
+- [ ] 실제로 다룬 주제와 실행 결과를 주차별 기록
+- [ ] HTTP와 REST API 기초 실습
+- [ ] Spring Boot 및 데이터베이스 연동은 구현 후 문서에 반영
+
+[작업 규칙](CONTRIBUTING.md)
